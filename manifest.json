@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-24T14:16:02Z",
+  "version": 4,
+  "updatedAt": "2026-12-24T14:31:25Z",
   "items": [
     {
       "id": "physics-ohm-worksheet",
@@ -23,6 +23,94 @@
       "sizeMb": 0.09,
       "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/physics-ohm-exam.pdf",
       "sha256": "abe317d4162e90c65cab96e4587aa7a4c034fc3f680d3bbda1cb7ddf47930029"
+    },
+    {
+      "id": "chemistry-mole-worksheet",
+      "title": "ورقة عمل الكيمياء: الحسابات الكيميائية والمول",
+      "subject": "الكيمياء",
+      "track": "scientific",
+      "category": "worksheets",
+      "pages": 5,
+      "sizeMb": 0.11,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/chemistry-mole-worksheet.pdf",
+      "sha256": "f9b228116a774ba4da0302ec559dcbbf7661fdf9064a1e6eb7d5d115cc79c558"
+    },
+    {
+      "id": "chemistry-mole-exam",
+      "title": "نموذج امتحان الكيمياء التدريبي: الحسابات الكيميائية والمول",
+      "subject": "الكيمياء",
+      "track": "scientific",
+      "category": "exams",
+      "pages": 3,
+      "sizeMb": 0.1,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/chemistry-mole-exam.pdf",
+      "sha256": "ca3ee4f8d100dcf62ded971c22682b8fd1d50a619ec4edf9bc3dc8eb4a8fa5fe"
+    },
+    {
+      "id": "math-specialized-differentiation-worksheet",
+      "title": "ورقة عمل الرياضيات المتخصصة: التفاضل",
+      "subject": "الرياضيات المتخصصة",
+      "track": "scientific",
+      "category": "worksheets",
+      "pages": 5,
+      "sizeMb": 0.11,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/math-specialized-differentiation-worksheet.pdf",
+      "sha256": "8ae3314ef055a7696498564cf5b63a9249b6c4fe11c4d519ffb0e94c46a1eb46"
+    },
+    {
+      "id": "math-specialized-differentiation-exam",
+      "title": "نموذج امتحان الرياضيات المتخصصة التدريبي: التفاضل",
+      "subject": "الرياضيات المتخصصة",
+      "track": "scientific",
+      "category": "exams",
+      "pages": 5,
+      "sizeMb": 0.1,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/math-specialized-differentiation-exam.pdf",
+      "sha256": "4bbc366c66767e550c4bd838f5fd4835df20f412cbcb210f027f5638c9529fe0"
+    },
+    {
+      "id": "biology-cell-worksheet",
+      "title": "ورقة عمل الأحياء: الخلية",
+      "subject": "الأحياء",
+      "track": "scientific",
+      "category": "worksheets",
+      "pages": 6,
+      "sizeMb": 0.12,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/biology-cell-worksheet.pdf",
+      "sha256": "1fe7df541fcf02453591f5c1672a2840a1791e3cbc65aed8830d5618a1423c46"
+    },
+    {
+      "id": "biology-cell-exam",
+      "title": "نموذج امتحان الأحياء التدريبي: الخلية",
+      "subject": "الأحياء",
+      "track": "scientific",
+      "category": "exams",
+      "pages": 4,
+      "sizeMb": 0.09,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/biology-cell-exam.pdf",
+      "sha256": "153d178bc4e3327c75ad8a951fbd50daabf340b473a1f9e857a7f03be8034ac3"
+    },
+    {
+      "id": "arabic-hal-worksheet",
+      "title": "ورقة عمل اللغة العربية: الحال",
+      "subject": "اللغة العربية",
+      "track": "both",
+      "category": "worksheets",
+      "pages": 5,
+      "sizeMb": 0.1,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/arabic-hal-worksheet.pdf",
+      "sha256": "191b1c98db52b1c600d4cdcc804480b08369ac2e4c9dbf0e47ea30e83dc3ff09"
+    },
+    {
+      "id": "arabic-hal-exam",
+      "title": "نموذج امتحان اللغة العربية التدريبي: الحال",
+      "subject": "اللغة العربية",
+      "track": "both",
+      "category": "exams",
+      "pages": 4,
+      "sizeMb": 0.1,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/arabic-hal-exam.pdf",
+      "sha256": "deb08cdd4f91371f0ab9c92832db53d83043bf74088cab11cf821d77d54c0ca4"
     }
   ],
   "questionsUrl": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/questions.json",
