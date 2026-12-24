@@ -1,7 +1,30 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-24T11:46:00Z",
-  "items": [],
+  "version": 2,
+  "updatedAt": "2026-12-24T14:02:28Z",
+  "items": [
+    {
+      "id": "physics-ohm-worksheet",
+      "title": "ورقة عمل الفيزياء: قانون أوم والتوالي والتوازي",
+      "subject": "الفيزياء",
+      "track": "scientific",
+      "category": "worksheets",
+      "pages": 4,
+      "sizeMb": 0.1,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/physics-ohm-worksheet.pdf",
+      "sha256": "5c9074207bdb3037909ada329e402d0b20c219b1af8ee1464533176baf8b7cea"
+    },
+    {
+      "id": "physics-ohm-exam",
+      "title": "نموذج امتحان الفيزياء التدريبي: قانون أوم والتوالي والتوازي",
+      "subject": "الفيزياء",
+      "track": "scientific",
+      "category": "exams",
+      "pages": 3,
+      "sizeMb": 0.09,
+      "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/physics-ohm-exam.pdf",
+      "sha256": "48fc6e49aba60838448f57c2415c36e4ea7c6b6760b4c7f2d762f0e39b333400"
+    }
+  ],
   "questionsUrl": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/questions.json",
   "questionsVersion": 1
 }
