@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-24T14:02:28Z",
+  "version": 3,
+  "updatedAt": "2026-12-24T14:16:02Z",
   "items": [
     {
       "id": "physics-ohm-worksheet",
@@ -11,7 +11,7 @@
       "pages": 4,
       "sizeMb": 0.1,
       "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/physics-ohm-worksheet.pdf",
-      "sha256": "5c9074207bdb3037909ada329e402d0b20c219b1af8ee1464533176baf8b7cea"
+      "sha256": "3b1315548632db800f8221c37264cc0c81a8d430206db67b594142194d2c7cf8"
     },
     {
       "id": "physics-ohm-exam",
@@ -22,7 +22,7 @@
       "pages": 3,
       "sizeMb": 0.09,
       "url": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/files/physics-ohm-exam.pdf",
-      "sha256": "48fc6e49aba60838448f57c2415c36e4ea7c6b6760b4c7f2d762f0e39b333400"
+      "sha256": "abe317d4162e90c65cab96e4587aa7a4c034fc3f680d3bbda1cb7ddf47930029"
     }
   ],
   "questionsUrl": "https://raw.githubusercontent.com/mahamoud199/manassat-content/main/questions.json",
